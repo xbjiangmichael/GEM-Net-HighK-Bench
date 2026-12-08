@@ -1,0 +1,42 @@
+{
+  "version": "3.2.0",
+  "trials": [
+    {
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "best_iteration": 746,
+      "validation_MAE": 20.7401015191629
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "best_iteration": 1199,
+      "validation_MAE": 19.945553728555872
+    },
+    {
+      "max_depth": 4,
+      "learning_rate": 0.03,
+      "best_iteration": 895,
+      "validation_MAE": 19.45591441197025
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.07,
+      "best_iteration": 599,
+      "validation_MAE": 19.82691369250965
+    },
+    {
+      "max_depth": 5,
+      "learning_rate": 0.07,
+      "best_iteration": 636,
+      "validation_MAE": 19.140871586919847
+    }
+  ],
+  "selected": {
+    "max_depth": 5,
+    "learning_rate": 0.07,
+    "best_iteration": 636,
+    "validation_MAE": 19.140871586919847
+  },
+  "features": 20
+}
